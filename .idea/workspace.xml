@@ -5,15 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c111aeca-ee5a-4a31-93bf-c0e1292f3450" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/src/catalogo.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/catalogo.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/comparativa.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/comparativa.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/propuesta.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/propuesta.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/sobre_la_app.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/sobre_la_app.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/LM_proyecto.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/LM_proyecto.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -30,18 +36,25 @@
   "keyToString": {
     "JavaScript Debug.comparativa.html.executor": "Run",
     "JavaScript Debug.index.html.executor": "Run",
+    "JavaScript Debug.index2.html.executor": "Run",
     "JavaScript Debug.propuesta.html.executor": "Run",
+    "JavaScript Debug.sobre_la_app.html.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/UsuarioM.AULA129-2-1/Desktop/LM/LM_proyecto",
+    "last_opened_file_path": "C:/Users/UsuarioM.AULA129-2-1/Desktop/LM/LM_proyecto/src",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\UsuarioM.AULA129-2-1\Desktop\LM\LM_proyecto\src" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
