@@ -91,6 +91,19 @@ body {
   height: 80px;
 }
 
+.caja-logo {
+  width: 80px;
+  height: 80px;
+  background-image: url("../assets/img/digivice.png");
+  background-size: 100% 100%;
+  background-position: center;
+  transition: background-image 0.1s ease;
+}
+
+.caja-logo:hover {
+  background-image: url("../assets/img/digivice-alt.png");
+}
+
 .menu {
   justify-content: space-evenly;
   border-radius: 5px;
