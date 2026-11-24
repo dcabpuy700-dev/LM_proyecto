@@ -5,9 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c111aeca-ee5a-4a31-93bf-c0e1292f3450" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/catalogo.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/catalogo.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/comparativa.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/comparativa.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/propuesta.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/propuesta.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/sobre_la_app.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/sobre_la_app.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
