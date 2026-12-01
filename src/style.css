@@ -127,7 +127,7 @@ body {
 }
 
 /*Preset para los botones de la pagina*/
-button {
+button, .menu a{
   display: flex;
   justify-content: center;
   align-items: center;
@@ -142,7 +142,7 @@ button {
 }
 
 /*Preset para el hover de los botones*/
-button:hover {
+button:hover, .menu a:hover {
   background: var(--bg-btn-hover);
   border-color: #000000;
   transform: scale(1.02);
