@@ -12,4 +12,4 @@
 [pruebas API](https://reqbin.com/)
 
 [html](https://validator.w3.org/nu/#textarea)
-[css](https://jigsaw.w3.org/css-validator/validator)
+[css](https://jigsaw.w3.org/css-validator/)
