@@ -8,41 +8,49 @@
 </head>
 <body>
 
+<!--Pagina principal-->
   <div class="main">
+    <!--Parte superior de la pagina-->
     <div class="top">
       <div class="caja-logo"></div>
       <div class="titulo">
         <strong>SISTEMA ONLINE: Principal</strong>
         <p class="text">Usa el buscador inferior o introduce un término para empezar.</p>
       </div>
-
+      <!--Barra de busqueda-->
         <div class="search-screen">    
           <input type="text" placeholder="Nombre o ID...">
           <button onclick="buscarDigimon(this)" class="buscar">Buscar</button>
         </div>
     </div>
+    <!--Menu que lleva a las diferentes paginas-->
     <div class="menu">
+      <!--Aqui se genera un listado completo de los items disponibles-->
       <a href="./catalogo.html">
       <button type="button">Catalogo</button>
       </a>
+      <!--Aqui se compara la informacion de items seleccionados-->
       <a href="./comparativa.html">
       <button type="button">Comparacion</button>
       </a>
+      <!--Aqui se da informacion sobre la pagina-->
       <a href="./sobre_la_app.html">
       <button type="button">Sobre la app</button>
       </a>
+      <!--Aqui se hace una propuesta/intencion a mejora-->
       <a href="./propuesta.html">
       <button type="button">Propuesta</button>
       </a>
     </div>
     <P></P>
+    <!--Parte inferior de la pagina-->
     <div class="bottom">
       <div class="texto">
         Esta aplicacion extrae datos de los Digimon desde la API "API"
       </div>
     </div>
   </div>
-  
+  <!--Enlazado al script de la pagina (no implementado)-->
     <script src="script.js"></script>
 </body>
 </html>
