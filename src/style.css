@@ -60,9 +60,10 @@ body {
   flex-direction: row;
   justify-content: space-between;
   align-items: start;
+  padding: 5px;
   padding-bottom: 30px;
-  padding-right: 150px;
   width: 95%;
+  background-color: #24262c;
 }
 
 .text {
