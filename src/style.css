@@ -1,7 +1,10 @@
 /* 1. MODO CLARO (Por defecto) */
 :root {
+  .top{
+    background-color: #77777a;
+  }
   --bg-body: #5d5d60;
-  --text-body: #5cf45c;
+  --text-body: #20f120;
   --bg-panel: #f3f4f6;
   --text-panel: #1f2937;
   --border-panel: #9ca3af;
@@ -15,6 +18,9 @@
 /*Si en ajustes del sistema se prefiere oscuro la pagina se ajusta*/
 @media (prefers-color-scheme: dark) {
   :root {
+    .top{
+      background-color: #24262c;
+    }
     --bg-body: #111215;
     --text-body: #33ff33;
     --bg-panel: rgb(31, 29, 29);
