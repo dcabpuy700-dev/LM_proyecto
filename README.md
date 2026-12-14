@@ -13,3 +13,7 @@
 
 [html](https://validator.w3.org/nu/#textarea)
 [css](https://jigsaw.w3.org/css-validator/)
+
+Hacer en el cierre del README la parte de:
+   - Lenguajes y estándares. Qué lenguajes hay en tu repositorio, contando también el de los datos de la API y el del canal, qué versión o estándar sigue cada uno y quién lo mantiene.
+- HTML de antes y de ahora. Una decisión de marcado de tu sitio, cómo se habría resuelto en HTML 4.01 o en XHTML 1.0 y qué gana la forma actual.
